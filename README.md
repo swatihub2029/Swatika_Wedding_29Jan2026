@@ -1,6 +1,6 @@
-# Vikash & Swatika — Wedding Invitation
+# Swatika & Vikash — Wedding Invitation
 
-Mobile-first interactive wedding invitation website for **Vikash Srivastava & Swatika Agrawal** (**Friday, 29th January 2027**, **Vistara CourtYard, Varanasi**).
+Mobile-first interactive wedding invitation website for **Swatika Agrawal & Vikash Srivastava** (**Friday, 29th January 2027**, **Vistara CourtYard, Varanasi**).
 
 ## Project Structure
 - `index.html` — Main HTML entry point (GitHub Pages root)
@@ -12,4 +12,4 @@ Mobile-first interactive wedding invitation website for **Vikash Srivastava & Sw
 
 ## GitHub Pages
 Enable **Settings → Pages → Deploy from a branch (`main` / `/ (root)`)** to share the live link at:
-`https://vsrivastava2029.github.io/Vikash_Wedding_29Jan/`
+`https://swatihub2029.github.io/Swatika_Wedding_29Jan2026/`
