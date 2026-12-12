@@ -10,7 +10,7 @@
       together: "Together with their families",
       groomName: "Vikash Srivastava",
       brideName: "Swatika Agrawal",
-      bookInsideNames: "Vikash & Swatika",
+      bookInsideNames: "Swatika & Vikash",
       groomParents: "Son of Sushil Kumar Srivastava & Bala Srivastava",
       brideParents: "Daughter of Sanjay Kumar Agrawal (Giriraj) & Shashi Agrawal",
       inviteLine: "We cordially invite you to share in the joy of our wedding celebration and bless us with your presence.",
@@ -38,7 +38,7 @@
       copyAddr: "Copy address",
       closingCelebrate: "We would be honoured by your presence as we celebrate this beautiful beginning.",
       withLove: "With Love & Warm Regards",
-      families: "The Srivastava Family",
+      families: "The Agrawal Family",
       tagline: "ONE BEAUTIFUL BEGINNING, TWO FAMILIES, A LIFETIME OF TOGETHERNESS",
       shareMoments: "Share Your Moments",
       tapCopyTag: "Tap to copy hashtag"
@@ -50,7 +50,7 @@
       together: "सपरिवार सादर आमंत्रण",
       groomName: "विकास श्रीवास्तव",
       brideName: "स्वातिका अग्रवाल",
-      bookInsideNames: "विकास एवं स्वातिका",
+      bookInsideNames: "स्वातिका एवं विकास",
       groomParents: "सुपुत्र श्री सुशील कुमार श्रीवास्तव एवं श्रीमती बाला श्रीवास्तव",
       brideParents: "सुपुत्री श्री संजय कुमार अग्रवाल (गिरिराज) एवं श्रीमती शशि अग्रवाल",
       inviteLine: "शुभ विवाह के पावन अवसर पर आपकी स्नेहमयी उपस्थिति प्रार्थनीय है",
@@ -78,7 +78,7 @@
       copyAddr: "पता कॉपी करें",
       closingCelebrate: "इस सुंदर नई शुरुआत के उत्सव में आपकी गरिमामयी उपस्थिति हमारे लिए सम्मान की बात होगी।",
       withLove: "स्नेह एवं हार्दिक सम्मान सहित",
-      families: "श्रीवास्तव परिवार",
+      families: "अग्रवाल परिवार",
       tagline: "एक सुंदर शुरुआत, दो परिवार, जीवन भर का साथ",
       shareMoments: "अपनी यादें साझा करें",
       tapCopyTag: "टैप कर हैशटैग कॉपी करें"
@@ -90,7 +90,7 @@
       together: "Poore Parivaar Ke Saath",
       groomName: "Vikash Srivastava",
       brideName: "Swatika Agrawal",
-      bookInsideNames: "Vikash & Swatika",
+      bookInsideNames: "Swatika & Vikash",
       groomParents: "Sushil Kumar Srivastava & Bala Srivastava ji ke suputra",
       brideParents: "Sanjay Kumar Agrawal (Giriraj) & Shashi Agrawal ji ki suputri",
       inviteLine: "Dil se aapko Shubh Vivah ka nyota hai",
@@ -118,7 +118,7 @@
       copyAddr: "Copy address",
       closingCelebrate: "Is khoobsurat shuruat ke jashn mein aapki upasthiti hamare liye garv ki baat hogi.",
       withLove: "Pyaar Aur Warm Regards Ke Saath",
-      families: "Srivastava Parivaar",
+      families: "Agrawal Parivaar",
       tagline: "ONE BEAUTIFUL BEGINNING, TWO FAMILIES, A LIFETIME OF TOGETHERNESS",
       shareMoments: "Share Your Moments",
       tapCopyTag: "Tap karke hashtag copy karein"
@@ -682,12 +682,12 @@
     const dict = I18N[currentLang];
     clearTypingTimers();
     if (instant) {
-      typeText(document.getElementById("groomTyped"), dict.groomName, 0, 0, true);
       typeText(document.getElementById("brideTyped"), dict.brideName, 0, 0, true);
+      typeText(document.getElementById("groomTyped"), dict.groomName, 0, 0, true);
       return;
     }
-    typeText(document.getElementById("groomTyped"), dict.groomName, 180, 48, false);
-    typeText(document.getElementById("brideTyped"), dict.brideName, 1080, 48, false);
+    typeText(document.getElementById("brideTyped"), dict.brideName, 180, 48, false);
+    typeText(document.getElementById("groomTyped"), dict.groomName, 1080, 48, false);
   }
 
   function startHeroTyping() {
@@ -943,10 +943,10 @@
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
       "BEGIN:VEVENT",
-      "UID:vikash-swatika-20270129@varanasi",
+      "UID:swatika-vikash-20270129@varanasi",
       "DTSTART:20270128T203000Z",
       "DTEND:20270129T003000Z",
-      "SUMMARY:Vikash & Swatika Wedding (Baraat & Pheras)",
+      "SUMMARY:Swatika & Vikash Wedding (Baraat & Pheras)",
       "LOCATION:Vistara CourtYard, Harahua Babatpur Airport Road, Varanasi",
       "DESCRIPTION:Pheras at 2:00 AM IST on Friday 29th Jan 2027.",
       "END:VEVENT",
@@ -956,7 +956,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "Vikash-Swatika-Wedding-2027.ics";
+    a.download = "Swatika-Vikash-Wedding-2027.ics";
     document.body.appendChild(a);
     a.click();
     a.remove();
