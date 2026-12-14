@@ -29,10 +29,10 @@
       storyHeading: "Our Story",
       locEyebrow: "Venue & Route",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Baraat & Pheras",
-      locFestiveVenue: "Wedding Festive Venue • Home",
-      homeTitle: "Home — Senpura, Piplani Katra",
-      homeEventsNote: "Sangeet & Matari Pujan",
+      locWeddingVenue: "Wedding Venue • Haldi, Matari Pujan, Baraat & Pheras",
+      locFestiveVenue: "Wedding Festive Venue • Piplani Katra",
+      homeTitle: "Virat Complex — Piplani Katra, Jaitpura",
+      homeEventsNote: "Mehendi & Sangeet",
       tapMap: "Tap map to open ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -69,10 +69,10 @@
       storyHeading: "हमारी कहानी",
       locEyebrow: "विवाह स्थल व मार्ग",
       locHeading: "स्थान",
-      locWeddingVenue: "विवाह स्थल • हल्दी, बारात व शुभ फेरे",
-      locFestiveVenue: "मांगलिक उत्सव स्थल • निवास",
-      homeTitle: "निवास — सेनपुरा, पिपलानी कटरा",
-      homeEventsNote: "संगीत व मातृका पूजन",
+      locWeddingVenue: "विवाह स्थल • हल्दी, मातृका पूजन, बारात व शुभ फेरे",
+      locFestiveVenue: "मांगलिक उत्सव स्थल • पिपलानी कटरा",
+      homeTitle: "विराट कॉम्प्लेक्स — पिपलानी कटरा, जैतपुरा",
+      homeEventsNote: "मेहंदी व संगीत",
       tapMap: "मैप खोलें ↗",
       getDir: "दिशा-निर्देश",
       copyAddr: "पता कॉपी करें",
@@ -109,10 +109,10 @@
       storyHeading: "Hamari Kahani",
       locEyebrow: "Venue Aur Raasta",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Baraat & Pheras",
-      locFestiveVenue: "Wedding Festive Venue • Ghar",
-      homeTitle: "Home — Senpura, Piplani Katra",
-      homeEventsNote: "Sangeet & Matari Pujan",
+      locWeddingVenue: "Wedding Venue • Haldi, Matari Pujan, Baraat & Pheras",
+      locFestiveVenue: "Wedding Festive Venue • Piplani Katra",
+      homeTitle: "Virat Complex — Piplani Katra, Jaitpura",
+      homeEventsNote: "Mehendi & Sangeet",
       tapMap: "Map kholein ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -153,7 +153,15 @@
       name: { en: "Sangeet", hi: "संगीत संध्या", hinglish: "Sangeet" },
       day: { en: "Wednesday, 27 Jan 2027", hi: "बुधवार, 27 जनवरी 2027", hinglish: "Wednesday, 27 Jan 2027" },
       time: { en: "Evening Celebrations", hi: "संध्या उत्सव", hinglish: "Evening Celebrations" },
-      place: "C-7/93 Senpura Piplani Katra, Varanasi"
+      place: "B-32 Virat Complex, Piplani Katra, Jaitpura, Varanasi-221001"
+    },
+    {
+      id: "mehendi",
+      icon: "🌿",
+      name: { en: "Mehendi", hi: "मेहंदी समारोह", hinglish: "Mehendi" },
+      day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
+      time: { en: "Daytime Celebrations", hi: "मध्याह्न उत्सव", hinglish: "Daytime Celebrations" },
+      place: "B-32 Virat Complex, Piplani Katra, Jaitpura, Varanasi-221001"
     },
     {
       id: "matari",
@@ -161,7 +169,7 @@
       name: { en: "Matari Pujan", hi: "मातृका पूजन", hinglish: "Matari Pujan" },
       day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
       time: { en: "Traditional Rituals", hi: "पारंपरिक पूजा", hinglish: "Traditional Rituals" },
-      place: "C-7/93 Senpura Piplani Katra, Varanasi"
+      place: "Vistara CourtYard, Varanasi"
     },
     {
       id: "pheras",
@@ -347,6 +355,26 @@
       ctx.ellipse(145, 250, 36, 76, -0.2, 0, Math.PI * 2);
       ctx.ellipse(215, 245, 42, 74, 0.25, 0, Math.PI * 2);
       ctx.fill();
+    } else if (type === "mehendi") {
+      const g = ctx.createLinearGradient(0, 0, 360, 480);
+      g.addColorStop(0, "#065f46");
+      g.addColorStop(0.55, "#047857");
+      g.addColorStop(1, "#022c22");
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, 360, 480);
+      ctx.filter = "blur(9px)";
+      // Botanical henna mandala & golden bokeh glow
+      for (let i = 0; i < 8; i++) {
+        const ang = (i / 8) * Math.PI * 2;
+        ctx.fillStyle = i % 2 ? "rgba(110, 231, 183, 0.35)" : "rgba(253, 230, 138, 0.32)";
+        ctx.beginPath();
+        ctx.ellipse(180 + Math.cos(ang) * 70, 215 + Math.sin(ang) * 70, 26, 44, ang, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillStyle = "rgba(254, 240, 138, 0.48)";
+      ctx.beginPath();
+      ctx.arc(180, 215, 38, 0, Math.PI * 2);
+      ctx.fill();
     } else if (type === "matari") {
       const g = ctx.createLinearGradient(0, 0, 360, 480);
       g.addColorStop(0, "#5c3d2e");
@@ -454,6 +482,7 @@
 
     sceneSprites.haldi = renderFunctionScene("haldi");
     sceneSprites.sangeet = renderFunctionScene("sangeet");
+    sceneSprites.mehendi = renderFunctionScene("mehendi");
     sceneSprites.matari = renderFunctionScene("matari");
     sceneSprites.pheras = renderFunctionScene("pheras");
   }
