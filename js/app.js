@@ -151,7 +151,7 @@
       id: "sangeet",
       icon: "💃",
       name: { en: "Sangeet", hi: "संगीत संध्या", hinglish: "Sangeet" },
-      day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
+      day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
       time: { en: "Evening Celebrations", hi: "संध्या उत्सव", hinglish: "Evening Celebrations" },
       place: "B-32 Virat Complex, Piplani Katra, Jaitpura, Varanasi-221001"
     },
@@ -159,7 +159,7 @@
       id: "mehendi",
       icon: "🌿",
       name: { en: "Mehendi", hi: "मेहंदी समारोह", hinglish: "Mehendi" },
-      day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
+      day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
       time: { en: "Daytime Celebrations", hi: "मध्याह्न उत्सव", hinglish: "Daytime Celebrations" },
       place: "B-32 Virat Complex, Piplani Katra, Jaitpura, Varanasi-221001"
     },
