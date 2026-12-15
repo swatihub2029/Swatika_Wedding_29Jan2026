@@ -28,7 +28,7 @@
       storyHeading: "Our Story",
       locEyebrow: "Venue & Route",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Jaimala, Pheras & Bidai",
+      locWeddingVenue: "Wedding Venue • Haldi, Jaimala, Wedding Rituals & Bidai",
       tapMap: "Tap map to open ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -64,7 +64,7 @@
       storyHeading: "हमारी कहानी",
       locEyebrow: "विवाह स्थल व मार्ग",
       locHeading: "स्थान",
-      locWeddingVenue: "विवाह स्थल • हल्दी, जयमाला, फेरे व विदाई",
+      locWeddingVenue: "विवाह स्थल • हल्दी, जयमाला, विवाह संस्कार व विदाई",
       tapMap: "मैप खोलें ↗",
       getDir: "दिशा-निर्देश",
       copyAddr: "पता कॉपी करें",
@@ -100,7 +100,7 @@
       storyHeading: "Hamari Kahani",
       locEyebrow: "Venue Aur Raasta",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Jaimala, Pheras & Bidai",
+      locWeddingVenue: "Wedding Venue • Haldi, Jaimala, Wedding Rituals & Bidai",
       tapMap: "Map kholein ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -147,9 +147,8 @@
     {
       id: "pheras",
       icon: "🔥",
-      name: { en: "Pheras", hi: "शुभ फेरे", hinglish: "Pheras" },
-      day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
-      time: { en: "Pheras — 30th Jan, 2:00 AM", hi: "फेरे — 30 जनवरी, रात्रि 2:00 बजे", hinglish: "Pheras — 30th Jan, 2:00 AM" },
+      name: { en: "THE SACRED WEDDING RITUALS", hi: "पावन विवाह संस्कार", hinglish: "THE SACRED WEDDING RITUALS" },
+      time: { en: "Saturday, 30th Jan • 2:00 AM", hi: "शनिवार, 30 जनवरी • रात्रि 2:00 बजे", hinglish: "Saturday, 30th Jan • 2:00 AM" },
       place: "Vistara CourtYard, Varanasi"
     },
     {
@@ -712,6 +711,7 @@
       const card = document.createElement("div");
       card.className = "fn-card-3d" + (fn.id === "haldi" ? " is-haldi" : fn.id === "jaimala" ? " is-jaimala" : "");
       const titleClass = "fn-title-3d" + (fn.name[currentLang].length > 21 ? " is-long" : "");
+      const dayMarkup = fn.day ? `<p class="fn-detail-line">📅 ${fn.day[currentLang]}</p>` : "";
       const dressMarkup = fn.dress
         ? `
           <div class="dress-row-3d">
@@ -726,7 +726,7 @@
           <div class="fn-anim-icon pauseable">${fn.icon}</div>
           <div>
             <h3 class="${titleClass}">${fn.name[currentLang]}</h3>
-            <p class="fn-detail-line">📅 ${fn.day[currentLang]}</p>
+            ${dayMarkup}
             <p class="fn-detail-line">⏰ ${fn.time[currentLang]}</p>
             <p class="fn-detail-line">📍 ${fn.place}</p>
           </div>
@@ -911,9 +911,9 @@
       "UID:swatika-vikash-20270129@varanasi",
       "DTSTART:20270129T203000Z",
       "DTEND:20270130T003000Z",
-      "SUMMARY:Swatika & Vikash Wedding (Jaimala & Pheras)",
+      "SUMMARY:Swatika & Vikash Wedding (The Sacred Wedding Rituals)",
       "LOCATION:Vistara CourtYard, Harahua Babatpur Airport Road, Varanasi",
-      "DESCRIPTION:Pheras on 30th Jan 2027 at 2:00 AM IST (Wedding on Friday, 29th Jan 2027).",
+      "DESCRIPTION:The Sacred Wedding Rituals on Saturday, 30th Jan 2027 at 2:00 AM IST.",
       "END:VEVENT",
       "END:VCALENDAR"
     ].join("\r\n");
