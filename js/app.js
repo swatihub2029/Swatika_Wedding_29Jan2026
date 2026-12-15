@@ -29,7 +29,7 @@
       storyHeading: "Our Story",
       locEyebrow: "Venue & Route",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Baraat & Pheras",
+      locWeddingVenue: "Wedding Venue • Haldi, Baraat, Pheras & Bidai",
       tapMap: "Tap map to open ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -66,7 +66,7 @@
       storyHeading: "हमारी कहानी",
       locEyebrow: "विवाह स्थल व मार्ग",
       locHeading: "स्थान",
-      locWeddingVenue: "विवाह स्थल • हल्दी, बारात व शुभ फेरे",
+      locWeddingVenue: "विवाह स्थल • हल्दी, बारात, फेरे व विदाई",
       tapMap: "मैप खोलें ↗",
       getDir: "दिशा-निर्देश",
       copyAddr: "पता कॉपी करें",
@@ -103,7 +103,7 @@
       storyHeading: "Hamari Kahani",
       locEyebrow: "Venue Aur Raasta",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Baraat & Pheras",
+      locWeddingVenue: "Wedding Venue • Haldi, Baraat, Pheras & Bidai",
       tapMap: "Map kholein ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -144,6 +144,14 @@
       name: { en: "Baraat & Pheras", hi: "बारात व शुभ फेरे", hinglish: "Baraat & Pheras" },
       day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
       time: { en: "Pheras at 2:00 AM", hi: "फेरे रात्रि 2:00 बजे", hinglish: "Pheras at 2:00 AM" },
+      place: "Vistara CourtYard, Varanasi"
+    },
+    {
+      id: "bidai",
+      icon: "💐",
+      name: { en: "Bidai (Bhigi Palkhe)", hi: "विदाई (भीगी पलकें)", hinglish: "Bidai (Bhigi Palkhe)" },
+      day: { en: "Saturday, 30 Jan 2027", hi: "शनिवार, 30 जनवरी 2027", hinglish: "Saturday, 30 Jan 2027" },
+      time: { en: "Morning at 5:00 AM", hi: "प्रातः 5:00 बजे", hinglish: "Morning at 5:00 AM" },
       place: "Vistara CourtYard, Varanasi"
     }
   ];
@@ -299,6 +307,23 @@
       ctx.beginPath();
       ctx.arc(180, 260, 96, 0, Math.PI * 2);
       ctx.fill();
+    } else if (type === "bidai") {
+      // Bidai: Warm Dawn Horizon & Golden Petals
+      const g = ctx.createLinearGradient(0, 0, 360, 480);
+      g.addColorStop(0, "#2f0e21");
+      g.addColorStop(0.55, "#782941");
+      g.addColorStop(1, "#c97b54");
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, 360, 480);
+      ctx.filter = "blur(9px)";
+      const dg = ctx.createRadialGradient(180, 250, 12, 180, 245, 110);
+      dg.addColorStop(0, "rgba(254, 243, 199, 0.92)");
+      dg.addColorStop(0.55, "rgba(251, 191, 36, 0.45)");
+      dg.addColorStop(1, "rgba(251, 191, 36, 0)");
+      ctx.fillStyle = dg;
+      ctx.beginPath();
+      ctx.arc(180, 245, 110, 0, Math.PI * 2);
+      ctx.fill();
     } else {
       // Pheras: Mandap & Sacred Agni Fire
       const g = ctx.createLinearGradient(0, 0, 360, 480);
@@ -388,6 +413,7 @@
 
     sceneSprites.haldi = renderFunctionScene("haldi");
     sceneSprites.pheras = renderFunctionScene("pheras");
+    sceneSprites.bidai = renderFunctionScene("bidai");
   }
 
   /* =====================================================================
