@@ -22,17 +22,14 @@
       scrollTime: "Pheras at 2:00 AM",
       pullHint: "Pull or tap the tassel to reveal",
       addCal: "Add to calendar",
-      festEyebrow: "Three Days of Joy",
+      festEyebrow: "Auspicious Celebrations",
       festHeading: "Wedding Festivities",
       swipeHint: "Swipe cards",
       storyEyebrow: "Captured Forever",
       storyHeading: "Our Story",
       locEyebrow: "Venue & Route",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Matari Pujan, Baraat & Pheras",
-      locFestiveVenue: "Wedding Festive Venue • Piplani Katra",
-      homeTitle: "Virat Complex — Piplani Katra, Jaitpura",
-      homeEventsNote: "Mehendi & Sangeet",
+      locWeddingVenue: "Wedding Venue • Haldi, Baraat & Pheras",
       tapMap: "Tap map to open ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -62,17 +59,14 @@
       scrollTime: "शुभ फेरे रात्रि 2:00 बजे",
       pullHint: "खोलने के लिए लटकन खींचें या टैप करें",
       addCal: "कैलेंडर में जोड़ें",
-      festEyebrow: "उत्सव के पावन दिन",
+      festEyebrow: "पावन मांगलिक उत्सव",
       festHeading: "मांगलिक कार्यक्रम",
       swipeHint: "कार्ड स्वाइप करें",
       storyEyebrow: "अनमोल यादें",
       storyHeading: "हमारी कहानी",
       locEyebrow: "विवाह स्थल व मार्ग",
       locHeading: "स्थान",
-      locWeddingVenue: "विवाह स्थल • हल्दी, मातृका पूजन, बारात व शुभ फेरे",
-      locFestiveVenue: "मांगलिक उत्सव स्थल • पिपलानी कटरा",
-      homeTitle: "विराट कॉम्प्लेक्स — पिपलानी कटरा, जैतपुरा",
-      homeEventsNote: "मेहंदी व संगीत",
+      locWeddingVenue: "विवाह स्थल • हल्दी, बारात व शुभ फेरे",
       tapMap: "मैप खोलें ↗",
       getDir: "दिशा-निर्देश",
       copyAddr: "पता कॉपी करें",
@@ -102,17 +96,14 @@
       scrollTime: "Pheras subah 2:00 AM",
       pullHint: "Reveal karne ke liye tassel kheenchein ya tap karein",
       addCal: "Calendar mein save karein",
-      festEyebrow: "Jashn Ke Teen Din",
+      festEyebrow: "Shubh Celebrations",
       festHeading: "Wedding Festivities",
       swipeHint: "Cards swipe karein",
       storyEyebrow: "Kuch Khaas Pal",
       storyHeading: "Hamari Kahani",
       locEyebrow: "Venue Aur Raasta",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Matari Pujan, Baraat & Pheras",
-      locFestiveVenue: "Wedding Festive Venue • Piplani Katra",
-      homeTitle: "Virat Complex — Piplani Katra, Jaitpura",
-      homeEventsNote: "Mehendi & Sangeet",
+      locWeddingVenue: "Wedding Venue • Haldi, Baraat & Pheras",
       tapMap: "Map kholein ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -146,30 +137,6 @@
       dress: { en: "Wear Pink & Yellow", hi: "गुलाबी व पीले परिधान", hinglish: "Wear Pink & Yellow" },
       swatch: "linear-gradient(135deg, #ec4899, #facc15)",
       colorName: { en: "Pink & Yellow", hi: "गुलाबी व पीला", hinglish: "Pink & Yellow" }
-    },
-    {
-      id: "sangeet",
-      icon: "💃",
-      name: { en: "Sangeet", hi: "संगीत संध्या", hinglish: "Sangeet" },
-      day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
-      time: { en: "Evening Celebrations", hi: "संध्या उत्सव", hinglish: "Evening Celebrations" },
-      place: "B-32 Virat Complex, Piplani Katra, Jaitpura, Varanasi-221001"
-    },
-    {
-      id: "mehendi",
-      icon: "🌿",
-      name: { en: "Mehendi", hi: "मेहंदी समारोह", hinglish: "Mehendi" },
-      day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
-      time: { en: "Daytime Celebrations", hi: "मध्याह्न उत्सव", hinglish: "Daytime Celebrations" },
-      place: "B-32 Virat Complex, Piplani Katra, Jaitpura, Varanasi-221001"
-    },
-    {
-      id: "matari",
-      icon: "🪔",
-      name: { en: "Matari Pujan", hi: "मातृका पूजन", hinglish: "Matari Pujan" },
-      day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
-      time: { en: "Traditional Rituals", hi: "पारंपरिक पूजा", hinglish: "Traditional Rituals" },
-      place: "Vistara CourtYard, Varanasi"
     },
     {
       id: "pheras",
@@ -332,67 +299,6 @@
       ctx.beginPath();
       ctx.arc(180, 260, 96, 0, Math.PI * 2);
       ctx.fill();
-    } else if (type === "sangeet") {
-      const g = ctx.createLinearGradient(0, 0, 360, 480);
-      g.addColorStop(0, "#1c1f4a");
-      g.addColorStop(0.55, "#4f183b");
-      g.addColorStop(1, "#2a0915");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, 360, 480);
-      ctx.filter = "blur(8px)";
-      // Fairy lights arc
-      for (let i = 0; i < 16; i++) {
-        const x = 20 + i * 22;
-        const y = 40 + Math.sin(i * 0.4) * 35;
-        ctx.fillStyle = i % 2 ? "#fde68a" : "#f472b6";
-        ctx.beginPath();
-        ctx.arc(x, y, 8, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      // Dancing couple silhouettes
-      ctx.fillStyle = "rgba(253, 224, 71, 0.36)";
-      ctx.beginPath();
-      ctx.ellipse(145, 250, 36, 76, -0.2, 0, Math.PI * 2);
-      ctx.ellipse(215, 245, 42, 74, 0.25, 0, Math.PI * 2);
-      ctx.fill();
-    } else if (type === "mehendi") {
-      const g = ctx.createLinearGradient(0, 0, 360, 480);
-      g.addColorStop(0, "#065f46");
-      g.addColorStop(0.55, "#047857");
-      g.addColorStop(1, "#022c22");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, 360, 480);
-      ctx.filter = "blur(9px)";
-      // Botanical henna mandala & golden bokeh glow
-      for (let i = 0; i < 8; i++) {
-        const ang = (i / 8) * Math.PI * 2;
-        ctx.fillStyle = i % 2 ? "rgba(110, 231, 183, 0.35)" : "rgba(253, 230, 138, 0.32)";
-        ctx.beginPath();
-        ctx.ellipse(180 + Math.cos(ang) * 70, 215 + Math.sin(ang) * 70, 26, 44, ang, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.fillStyle = "rgba(254, 240, 138, 0.48)";
-      ctx.beginPath();
-      ctx.arc(180, 215, 38, 0, Math.PI * 2);
-      ctx.fill();
-    } else if (type === "matari") {
-      const g = ctx.createLinearGradient(0, 0, 360, 480);
-      g.addColorStop(0, "#5c3d2e");
-      g.addColorStop(0.55, "#8b6346");
-      g.addColorStop(1, "#3b171b");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, 360, 480);
-      ctx.filter = "blur(9px)";
-      // Mehendi / Rangoli floral mandala glow
-      ctx.strokeStyle = "rgba(250, 225, 175, 0.55)";
-      ctx.lineWidth = 10;
-      ctx.beginPath();
-      ctx.arc(180, 210, 82, 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.fillStyle = "rgba(251, 191, 36, 0.45)";
-      ctx.beginPath();
-      ctx.arc(180, 210, 36, 0, Math.PI * 2);
-      ctx.fill();
     } else {
       // Pheras: Mandap & Sacred Agni Fire
       const g = ctx.createLinearGradient(0, 0, 360, 480);
@@ -481,9 +387,6 @@
     });
 
     sceneSprites.haldi = renderFunctionScene("haldi");
-    sceneSprites.sangeet = renderFunctionScene("sangeet");
-    sceneSprites.mehendi = renderFunctionScene("mehendi");
-    sceneSprites.matari = renderFunctionScene("matari");
     sceneSprites.pheras = renderFunctionScene("pheras");
   }
 
