@@ -19,7 +19,7 @@
       saveHeading: "Save the Date",
       scrollDateTag: "Save The Date",
       scrollDateMain: "Friday, 29th Jan 2027",
-      scrollTime: "Pheras at 2:00 AM",
+      scrollTime: "Pheras — 30th Jan, 2:00 AM",
       pullHint: "Pull or tap the tassel to reveal",
       addCal: "Add to calendar",
       festEyebrow: "Auspicious Celebrations",
@@ -56,7 +56,7 @@
       saveHeading: "तिथि सहेजें",
       scrollDateTag: "शुभ विवाह तिथि",
       scrollDateMain: "शुक्रवार, 29 जनवरी 2027",
-      scrollTime: "शुभ फेरे रात्रि 2:00 बजे",
+      scrollTime: "शुभ फेरे — 30 जनवरी, रात्रि 2:00 बजे",
       pullHint: "खोलने के लिए लटकन खींचें या टैप करें",
       addCal: "कैलेंडर में जोड़ें",
       festEyebrow: "पावन मांगलिक उत्सव",
@@ -93,7 +93,7 @@
       saveHeading: "Save the Date",
       scrollDateTag: "Save The Date",
       scrollDateMain: "Friday, 29th Jan 2027",
-      scrollTime: "Pheras subah 2:00 AM",
+      scrollTime: "Pheras — 30th Jan, 2:00 AM",
       pullHint: "Reveal karne ke liye tassel kheenchein ya tap karein",
       addCal: "Calendar mein save karein",
       festEyebrow: "Shubh Celebrations",
@@ -143,7 +143,7 @@
       icon: "🔥",
       name: { en: "Baraat & Pheras", hi: "बारात व शुभ फेरे", hinglish: "Baraat & Pheras" },
       day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
-      time: { en: "Pheras at 2:00 AM", hi: "फेरे रात्रि 2:00 बजे", hinglish: "Pheras at 2:00 AM" },
+      time: { en: "Pheras — 30th Jan, 2:00 AM", hi: "फेरे — 30 जनवरी, रात्रि 2:00 बजे", hinglish: "Pheras — 30th Jan, 2:00 AM" },
       place: "Vistara CourtYard, Varanasi"
     },
     {
@@ -876,7 +876,7 @@
   /* =====================================================================
      10. COUNTDOWN, CALENDAR, COPY, LANGUAGE & PRELOADER
   ===================================================================== */
-  const targetTs = new Date("2027-01-29T02:00:00+05:30").getTime();
+  const targetTs = new Date("2027-01-30T02:00:00+05:30").getTime();
   function updateCountdown() {
     const diff = Math.max(0, targetTs - Date.now());
     const d = Math.floor(diff / 86400000);
@@ -902,11 +902,11 @@
       "VERSION:2.0",
       "BEGIN:VEVENT",
       "UID:swatika-vikash-20270129@varanasi",
-      "DTSTART:20270128T203000Z",
-      "DTEND:20270129T003000Z",
+      "DTSTART:20270129T203000Z",
+      "DTEND:20270130T003000Z",
       "SUMMARY:Swatika & Vikash Wedding (Baraat & Pheras)",
       "LOCATION:Vistara CourtYard, Harahua Babatpur Airport Road, Varanasi",
-      "DESCRIPTION:Pheras at 2:00 AM IST on Friday 29th Jan 2027.",
+      "DESCRIPTION:Pheras on 30th Jan 2027 at 2:00 AM IST (Wedding on Friday, 29th Jan 2027).",
       "END:VEVENT",
       "END:VCALENDAR"
     ].join("\r\n");
