@@ -29,7 +29,7 @@
       storyHeading: "Our Story",
       locEyebrow: "Venue & Route",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Baraat, Pheras & Bidai",
+      locWeddingVenue: "Wedding Venue • Haldi, Jaimala, Pheras & Bidai",
       tapMap: "Tap map to open ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -66,7 +66,7 @@
       storyHeading: "हमारी कहानी",
       locEyebrow: "विवाह स्थल व मार्ग",
       locHeading: "स्थान",
-      locWeddingVenue: "विवाह स्थल • हल्दी, बारात, फेरे व विदाई",
+      locWeddingVenue: "विवाह स्थल • हल्दी, जयमाला, फेरे व विदाई",
       tapMap: "मैप खोलें ↗",
       getDir: "दिशा-निर्देश",
       copyAddr: "पता कॉपी करें",
@@ -103,7 +103,7 @@
       storyHeading: "Hamari Kahani",
       locEyebrow: "Venue Aur Raasta",
       locHeading: "Location",
-      locWeddingVenue: "Wedding Venue • Haldi, Baraat, Pheras & Bidai",
+      locWeddingVenue: "Wedding Venue • Haldi, Jaimala, Pheras & Bidai",
       tapMap: "Map kholein ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -139,9 +139,18 @@
       colorName: { en: "Pink & Yellow", hi: "गुलाबी व पीला", hinglish: "Pink & Yellow" }
     },
     {
+      id: "jaimala",
+      icon: "🪷",
+      image: "images/jaimala.jpg?v=202612160055",
+      name: { en: "THE GRAND JAIMALA CEREMONY", hi: "भव्य जयमाला समारोह", hinglish: "THE GRAND JAIMALA CEREMONY" },
+      day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
+      time: { en: "Evening Celebrations", hi: "संध्या उत्सव", hinglish: "Evening Celebrations" },
+      place: "Vistara CourtYard, Varanasi"
+    },
+    {
       id: "pheras",
       icon: "🔥",
-      name: { en: "Baraat & Pheras", hi: "बारात व शुभ फेरे", hinglish: "Baraat & Pheras" },
+      name: { en: "Pheras", hi: "शुभ फेरे", hinglish: "Pheras" },
       day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
       time: { en: "Pheras — 30th Jan, 2:00 AM", hi: "फेरे — 30 जनवरी, रात्रि 2:00 बजे", hinglish: "Pheras — 30th Jan, 2:00 AM" },
       place: "Vistara CourtYard, Varanasi"
@@ -704,7 +713,8 @@
     festWrap.innerHTML = "";
     FESTIVITIES.forEach((fn, idx) => {
       const card = document.createElement("div");
-      card.className = "fn-card-3d" + (fn.id === "haldi" ? " is-haldi" : "");
+      card.className = "fn-card-3d" + (fn.id === "haldi" ? " is-haldi" : fn.id === "jaimala" ? " is-jaimala" : "");
+      const titleClass = "fn-title-3d" + (fn.name[currentLang].length > 21 ? " is-long" : "");
       const dressMarkup = fn.dress
         ? `
           <div class="dress-row-3d">
@@ -713,12 +723,12 @@
           </div>`
         : `<div class="fn-ornament-bar" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div>`;
       card.innerHTML = `
-        <img class="fn-scene-bg" src="${sceneSprites[fn.id]}" alt="" />
+        <img class="fn-scene-bg" src="${fn.image || sceneSprites[fn.id]}" alt="" />
         <div class="neighbor-veil"></div>
         <div class="fn-card-overlay">
           <div class="fn-anim-icon pauseable">${fn.icon}</div>
           <div>
-            <h3 class="fn-title-3d">${fn.name[currentLang]}</h3>
+            <h3 class="${titleClass}">${fn.name[currentLang]}</h3>
             <p class="fn-detail-line">📅 ${fn.day[currentLang]}</p>
             <p class="fn-detail-line">⏰ ${fn.time[currentLang]}</p>
             <p class="fn-detail-line">📍 ${fn.place}</p>
@@ -904,7 +914,7 @@
       "UID:swatika-vikash-20270129@varanasi",
       "DTSTART:20270129T203000Z",
       "DTEND:20270130T003000Z",
-      "SUMMARY:Swatika & Vikash Wedding (Baraat & Pheras)",
+      "SUMMARY:Swatika & Vikash Wedding (Jaimala & Pheras)",
       "LOCATION:Vistara CourtYard, Harahua Babatpur Airport Road, Varanasi",
       "DESCRIPTION:Pheras on 30th Jan 2027 at 2:00 AM IST (Wedding on Friday, 29th Jan 2027).",
       "END:VEVENT",
