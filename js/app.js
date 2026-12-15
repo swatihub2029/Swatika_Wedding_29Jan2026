@@ -420,7 +420,7 @@
      3. WEDDING BACKGROUND MUSIC (music/wedding_song.mp3)
   ===================================================================== */
   const Music = (function () {
-    const AUDIO_PATH = "music/wedding_song.mp3";
+    const AUDIO_PATH = "music/wedding_song.mp3?v=202612160038";
     const TARGET_VOL = 0.85;
     let audio = null;
     let playing = false;
